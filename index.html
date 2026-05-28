@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Informático — Sistema de Soporte Técnico Inteligente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="etapa-intro">
+  <section class="pantalla-presentacion" id="pantallaIntro">
+    <div class="presentacion-contenido">
+      <div class="presentacion-texto">
+        <img class="logo-portada" src="assets/images/logo_solutions_tech.png" alt="Logo del proyecto">
+        <p class="sobrelinea">Bienvenida interactiva</p>
+        <h1>El Informático 🤖</h1>
+        <p id="mensajeRobotIntro">Toca el robot o reproduce el video para iniciar la presentación del sistema.</p>
+        <div class="acciones-presentacion">
+          <button class="boton-principal" type="button" id="botonReproducirIntro">Reproducir presentación</button>
+          <button class="boton-secundario" type="button" id="botonSaltarIntro">Saltar video</button>
+        </div>
+      </div>
+      <button class="robot-interactivo" type="button" id="robotInteractivo" aria-label="Activar robot">
+        <img src="assets/images/informatico.png" alt="Robot El Informático">
+      </button>
+      <video class="video-presentacion" id="videoIntro" src="assets/videos/intro_robot.mp4" controls playsinline></video>
+    </div>
+  </section>
+
+  <section class="pantalla-presentacion" id="pantallaPlataforma">
+    <div class="presentacion-contenido presentacion-plataforma">
+      <div class="presentacion-texto">
+        <img class="logo-portada" src="assets/images/logo_solutions_tech.png" alt="Logo del proyecto">
+        <p class="sobrelinea">Plataforma inteligente</p>
+        <h1>Centro de soporte técnico</h1>
+        <p id="mensajeVideoPlataforma">Mira este segundo video. Al finalizar entrarás directamente al diagnóstico conversacional.</p>
+        <div class="acciones-presentacion">
+          <button class="boton-principal" type="button" id="botonReproducirPlataforma">Reproducir video</button>
+          <button class="boton-secundario" type="button" id="botonIrDiagnostico">Ir al diagnóstico</button>
+        </div>
+      </div>
+      <div class="visual-plataforma">
+        <img src="assets/images/diagnostico_visual.png" alt="Vista visual de la plataforma">
+      </div>
+      <video class="video-presentacion" id="videoPlataforma" src="assets/videos/soporte_avanzado.mp4" controls playsinline></video>
+    </div>
+  </section>
+
+  <div class="aplicacion">
+    <header class="encabezado">
+      <div class="marca">
+        <img class="logo-proyecto" src="assets/images/logo_solutions_tech.png" alt="Logo del proyecto">
+        <div>
+          <p>Sistema de soporte técnico inteligente</p>
+          <h1>El Informático 🤖</h1>
+        </div>
+      </div>
+      <div class="estado" id="estadoSistema">Diagnóstico inicial</div>
+    </header>
+
+    <main class="contenido">
+      <section class="panel-chat">
+        <div class="hero-chat">
+          <img src="assets/images/diagnostico_visual.png" alt="Robot asistente con tableta">
+        </div>
+        <div class="cabecera-chat">
+          <img src="assets/images/informatico.png" alt="El Informático">
+          <div>
+          <p>Diagnóstico conversacional</p>
+            <h2>Primera ayuda rápida</h2>
+          </div>
+        </div>
+        <div class="mensajes" id="mensajesChat" aria-live="polite"></div>
+        <div class="opciones-chat" id="opcionesChat"></div>
+      </section>
+
+      <section class="panel-servicio">
+        <div class="imagen-servicio">
+          <img src="assets/images/llamada_visual.png" alt="Centro de soporte técnico escolar">
+        </div>
+
+        <aside class="asistente">
+          <div class="asistente-cabecera">
+            <img src="assets/images/informatico.png" alt="Asistente El Informático">
+            <div>
+              <p>Asistente inteligente</p>
+              <h2>Guía del caso</h2>
+            </div>
+          </div>
+          <p id="mensajeAsistente">Selecciona una opción en la conversación para iniciar el diagnóstico.</p>
+          <div class="medidor">
+            <span id="barraProgreso"></span>
+          </div>
+        </aside>
+
+        <article class="llamada" id="panelLlamada">
+          <div class="espera-llamada">
+            <h2>Servicio de llamada</h2>
+            <p>Si la conversación no resuelve el problema, aquí se activará el agente, el audio y la infografía paso a paso.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <nav class="navegacion" id="navegacion"></nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
